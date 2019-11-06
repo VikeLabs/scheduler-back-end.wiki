@@ -18,7 +18,7 @@ Install Node for your opperating system
 * [Linux](#Linux)
 #### Windows
 
-_If you already have node and npm installed skip to step #7_
+_If you already have node and npm installed skip to [Cloning](#Clone) the repo
 
 1. Go to https://nodejs.org/en/download/ and download the `lts` Windows Installer (.msi)
 
